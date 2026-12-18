@@ -33,11 +33,9 @@ section {padding:96px;}
 } */
 
 h1, h2, h3, h4,
-.hero-card-header {
+.feature-album {
     font-family: var(--lr-font-display);
-}
-.newsletter-header {
-    font-family: var(--lr-font-display);
+    color: var(--lr-cream);
 }
 
 .btn {
@@ -49,7 +47,9 @@ h1, h2, h3, h4,
     --bs-btn-focus-shadow-rgb: var(--lr-cyan-rgb);
 }
 
-
+.carousel {
+    background-color: var(--lr-black);
+}
 
 .nav {
     background-color: #FFF7F0;
