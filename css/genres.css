@@ -48,8 +48,21 @@ h1, h2, h3, h4,
     --bs-btn-focus-shadow-rgb: var(--lr-cyan-rgb);
 }
 
-.carousel {
+.row {
+    display: flex;
+    flex-direction: row;
     background-color: var(--lr-black);
+}
+
+/* .item {
+    flex: 1;
+} */ 
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 100px 200px;
+  gap: 16px;
 }
 
 .nav {

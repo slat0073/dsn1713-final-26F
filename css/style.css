@@ -80,6 +80,10 @@ h1, h2, h3, h4,
 
 }
 
+.feature {
+    text-align: center;
+}
+
 /* .casette-wall {
     display: flex;
     align-items: flex-end;
