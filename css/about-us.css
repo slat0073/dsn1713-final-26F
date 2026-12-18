@@ -33,10 +33,10 @@ section {padding:96px;}
 } */
 
 h1, h2, h3, h4,
-.hero-card-header {
+.about-us-header {
     font-family: var(--lr-font-display);
 }
-.newsletter-header {
+.special-orders-header {
     font-family: var(--lr-font-display);
 }
 
@@ -49,45 +49,14 @@ h1, h2, h3, h4,
     --bs-btn-focus-shadow-rgb: var(--lr-cyan-rgb);
 }
 
-.hero {
+.header-image {
     position: relative;
-    background-image: url('../images/vinyls-in-boxes-2400.webp');
+    background-image: url(../images/vinyls-lined-up-2400.webp);
     background-size: cover;
     background-position: center;
     padding-block: 8rem;
     min-height: 80vh;
 }
-
-.hero-card {
-    background-color: var(--lr-cream);
-    position: relative;
-    inset: 0;
-    background-color: #FFF7F0;
-    padding: 48px;
-    max-width: 50%;;
-}
-
-.hero p {
-    font-size: 0.8em;
-    color: #000000;
-}
-
-.newsletter {
-    background-color: var(--lr-cream);
-    /* background-image: url('../images/casette-wall-2400.webp'); */
-    display: flex;
-    align-items: flex-start;
-
-}
-
-/* .casette-wall {
-    display: flex;
-    align-items: flex-end;
-} */
-/* .container {
-    background-color: #FFF7F0;
-    background-size: cover;
-} */
 
 .nav {
     background-color: #FFF7F0;
